@@ -1,0 +1,28 @@
+.mmacc-cols { display: flex; gap: 24px; align-items: flex-start; }
+.mmacc-main { flex: 1 1 auto; min-width: 0; }
+.mmacc-side { flex: 0 0 280px; }
+@media (max-width: 960px) { .mmacc-cols { display: block; } .mmacc-side { margin-top: 24px; } }
+.mmacc-box { background: #fff; border: 1px solid #c3c4c7; padding: 12px 16px; margin-bottom: 16px; }
+.mmacc-box h2 { margin-top: 0; font-size: 1.1em; }
+.mmacc-box ul { list-style: disc; padding-left: 18px; }
+.mmacc-cards { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
+.mmacc-card { background: #fff; border: 1px solid #c3c4c7; border-top: 4px solid #2271b1; padding: 12px 16px; min-width: 130px; }
+.mmacc-card.good { border-top-color: #00a32a; }
+.mmacc-card.error { border-top-color: #b32d2e; }
+.mmacc-card.warning { border-top-color: #996800; }
+.mmacc-card.notice { border-top-color: #50575e; }
+.mmacc-num { display: block; font-size: 28px; font-weight: 600; line-height: 1.2; }
+.mmacc-sev { display: inline-block; padding: 1px 8px; border-radius: 3px; font-size: 12px; font-weight: 600; color: #fff; }
+.mmacc-sev-error { background: #b32d2e; }
+.mmacc-sev-warning { background: #8a5a00; }
+.mmacc-sev-notice { background: #50575e; }
+.mmacc-issues { margin: 8px 0; }
+.mmacc-issues li { margin-bottom: 10px; }
+.mmacc-issues code { word-break: break-all; }
+.mmacc-fix { color: #3c434a; }
+.mmacc-ignore { font-size: 12px; }
+.mmacc-posts td.num, .mmacc-posts th.num, .mmacc-common td.num { width: 90px; text-align: right; }
+.mmacc-posts summary, .mmacc-common summary { cursor: pointer; }
+.mmacc-preview { background: #fff; border: 1px solid #c3c4c7; padding: 8px 24px; max-width: 800px; }
+.mmacc-ok { color: #00701a; font-weight: 600; }
+#mmacc-box .mmacc-issues li { font-size: 12px; }
